@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Witness from Amnesty International",
+    "publisher_or_creator": "Amnesty International",
+    "primary_category": "Field Investigations",
+    "target_audience": "General Public",
+    "description": "A narrative series that takes listeners inside Amnesty International's Research and Crisis Response teams as they investigate abuses in some of the world's most dangerous and volatile places. Six episodes (2020) cover cases from a hidden migrant-worker abuse scandal to a mass-surveillance operation ('Unknown Number'). The series appears to have concluded after its first season, but remains one of the best produced windows into how a field investigation actually happens.",
+    "key_topics": ["Field investigations", "Migrant worker abuse", "Digital surveillance"],
+    "website_url": "https://www.amnesty.org/en/witness/",
+    "status": "Archived (2020) — six episodes, still worth the listen"
+  },
+  {
+    "title": "Rights on the Line",
+    "publisher_or_creator": "Front Line Defenders",
+    "primary_category": "Frontline Activism",
+    "target_audience": "Activists",
+    "description": "Human rights defenders speaking in their own words about the personal cost of the work and how they keep going — episodes have covered activism in Palestine, digital rights in Africa, environmental defenders, and LGBTQI+ rights. Now in its fifth season and still releasing new episodes.",
+    "key_topics": ["Defenders at risk", "Activist testimony", "Protection & security"],
+    "website_url": "https://www.frontlinedefenders.org/en/podcast",
+    "status": "Active"
+  },
+  {
+    "title": "Rights & Wrongs",
+    "publisher_or_creator": "Human Rights Watch",
+    "primary_category": "Field Investigations",
+    "target_audience": "General Public",
+    "description": "HRW's flagship podcast, hosted by writer and lawyer Ngofeen Mputubwele, takes one major human rights story per episode and works it through HRW's own researchers and voices from the ground. Actively producing new seasons, including a 2026 season on forced displacement.",
+    "key_topics": ["Investigative reporting", "Displacement & refugees", "Accountability"],
+    "website_url": "https://www.hrw.org/video-photos/podcast/rights-and-wrongs",
+    "status": "Active"
+  },
+  {
+    "title": "Strength + Solidarity",
+    "publisher_or_creator": "Hosted by Akwe Amosu",
+    "primary_category": "Frontline Activism",
+    "target_audience": "Activists",
+    "description": "Conversations with rights activists worldwide about the tactics and strategy behind their work — building movements, weathering state repression, and avoiding burnout. Long-running and focused on the how of activism, not the news cycle around it.",
+    "key_topics": ["Movement building", "State repression", "Activist strategy & burnout"],
+    "website_url": "https://strengthandsolidarity.org/podcasts/",
+    "status": "Long-running"
+  },
+  {
+    "title": "Entitled",
+    "publisher_or_creator": "Yale Law School's Schell Center & the University of Chicago's Pozen Family Center for Human Rights",
+    "primary_category": "Legal & Policy",
+    "target_audience": "Legal Scholars",
+    "description": "Law professors Claudia Flores (Yale) and Tom Ginsburg (UChicago) unpack the legal frameworks behind international human rights — why rights matter, where the framework strains, and how enforcement plays out in the real world.",
+    "key_topics": ["International human rights law", "Enforcement mechanisms", "Policy debates"],
+    "website_url": "https://law.yale.edu/schell/entitled-podcast",
+    "status": "Active"
+  },
+  {
+    "title": "KickBack: The Global Anticorruption Podcast",
+    "publisher_or_creator": "Centre for the Study of Corruption, University of Sussex (formerly the Global Anticorruption Blog / ICRN)",
+    "primary_category": "Legal & Policy",
+    "target_audience": "Legal Scholars",
+    "description": "Interviews with scholars, investigators, and policymakers on how corruption actually works and how it's fought — state capture, sports integrity, sanctions and enforcement tools like the FCPA, and the journalists and whistleblowers who expose it.",
+    "key_topics": ["Anti-corruption", "Kleptocracy", "International enforcement"],
+    "website_url": "https://www.sussex.ac.uk/research/centres/centre-for-study-of-corruption/about/kickback_and_blog",
+    "status": "Active"
+  },
+  {
+    "title": "How to Fix the Internet",
+    "publisher_or_creator": "Electronic Frontier Foundation",
+    "primary_category": "Digital Rights",
+    "target_audience": "Technical Defenders",
+    "description": "EFF's Cindy Cohn and guests dig into surveillance, censorship, platform power, and AI with the people building real alternatives. On hiatus as of early 2026, but its six-season archive is deep and still relevant.",
+    "key_topics": ["Surveillance", "Digital rights", "AI & privacy"],
+    "website_url": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "status": "On hiatus — archive still active"
+  },
+  {
+    "title": "CIVICUS Voices",
+    "publisher_or_creator": "CIVICUS (global civil society alliance)",
+    "primary_category": "Frontline Activism",
+    "target_audience": "Activists",
+    "description": "A season-based series centering the voices of people, communities, and organizations defending civil liberties. Recent seasons have focused on the right to peaceful assembly, from labor protests to LGBTQI+ activism in Africa.",
+    "key_topics": ["Civic space", "Freedom of assembly", "Grassroots organizing"],
+    "website_url": "https://www.civicus.org/index.php/media-center/resources/podcastcivicusvoices",
+    "status": "Active"
+  },
+  {
+    "title": "Mongabay Newscast",
+    "publisher_or_creator": "Mongabay",
+    "primary_category": "Environmental Justice",
+    "target_audience": "General Public",
+    "description": "A long-running, prolific environmental journalism podcast that regularly features Indigenous land defenders, community land-rights fights, and the human cost of extraction, alongside broader biodiversity and climate reporting.",
+    "key_topics": ["Indigenous land rights", "Environmental defenders", "Extraction & conservation"],
+    "website_url": "https://news.mongabay.com/podcasts/",
+    "status": "Active"
+  }
+]
