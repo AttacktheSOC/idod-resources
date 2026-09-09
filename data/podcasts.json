@@ -7,14 +7,14 @@
     "description": "A narrative series that takes listeners inside Amnesty International's Research and Crisis Response teams as they investigate abuses in some of the world's most dangerous and volatile places. Six episodes (2020) cover cases from a hidden migrant-worker abuse scandal to a mass-surveillance operation ('Unknown Number'). The series appears to have concluded after its first season, but remains one of the best produced windows into how a field investigation actually happens.",
     "key_topics": ["Field investigations", "Migrant worker abuse", "Digital surveillance"],
     "website_url": "https://www.amnesty.org/en/witness/",
-    "status": "Archived (2020) — six episodes, still worth the listen"
+    "status": "Archived (2020), six episodes, still worth the listen"
   },
   {
     "title": "Rights on the Line",
     "publisher_or_creator": "Front Line Defenders",
     "primary_category": "Frontline Activism",
     "target_audience": "Activists",
-    "description": "Human rights defenders speaking in their own words about the personal cost of the work and how they keep going — episodes have covered activism in Palestine, digital rights in Africa, environmental defenders, and LGBTQI+ rights. Now in its fifth season and still releasing new episodes.",
+    "description": "Human rights defenders speaking in their own words about the personal cost of the work and how they keep going. Episodes have covered activism in Palestine, digital rights in Africa, environmental defenders, and LGBTQI+ rights. Now in its fifth season and still releasing new episodes.",
     "key_topics": ["Defenders at risk", "Activist testimony", "Protection & security"],
     "website_url": "https://www.frontlinedefenders.org/en/podcast",
     "status": "Active"
@@ -34,7 +34,7 @@
     "publisher_or_creator": "Hosted by Akwe Amosu",
     "primary_category": "Frontline Activism",
     "target_audience": "Activists",
-    "description": "Conversations with rights activists worldwide about the tactics and strategy behind their work — building movements, weathering state repression, and avoiding burnout. Long-running and focused on the how of activism, not the news cycle around it.",
+    "description": "Conversations with rights activists worldwide about the tactics and strategy behind their work: building movements, weathering state repression, and avoiding burnout. Long-running and focused on the how of activism, not the news cycle around it.",
     "key_topics": ["Movement building", "State repression", "Activist strategy & burnout"],
     "website_url": "https://strengthandsolidarity.org/podcasts/",
     "status": "Long-running"
@@ -44,7 +44,7 @@
     "publisher_or_creator": "Yale Law School's Schell Center & the University of Chicago's Pozen Family Center for Human Rights",
     "primary_category": "Legal & Policy",
     "target_audience": "Legal Scholars",
-    "description": "Law professors Claudia Flores (Yale) and Tom Ginsburg (UChicago) unpack the legal frameworks behind international human rights — why rights matter, where the framework strains, and how enforcement plays out in the real world.",
+    "description": "Law professors Claudia Flores (Yale) and Tom Ginsburg (UChicago) unpack the legal frameworks behind international human rights: why rights matter, where the framework strains, and how enforcement plays out in the real world.",
     "key_topics": ["International human rights law", "Enforcement mechanisms", "Policy debates"],
     "website_url": "https://law.yale.edu/schell/entitled-podcast",
     "status": "Active"
@@ -54,7 +54,7 @@
     "publisher_or_creator": "Centre for the Study of Corruption, University of Sussex (formerly the Global Anticorruption Blog / ICRN)",
     "primary_category": "Legal & Policy",
     "target_audience": "Legal Scholars",
-    "description": "Interviews with scholars, investigators, and policymakers on how corruption actually works and how it's fought — state capture, sports integrity, sanctions and enforcement tools like the FCPA, and the journalists and whistleblowers who expose it.",
+    "description": "Interviews with scholars, investigators, and policymakers on how corruption actually works and how it's fought: state capture, sports integrity, sanctions and enforcement tools like the FCPA, and the journalists and whistleblowers who expose it.",
     "key_topics": ["Anti-corruption", "Kleptocracy", "International enforcement"],
     "website_url": "https://www.sussex.ac.uk/research/centres/centre-for-study-of-corruption/about/kickback_and_blog",
     "status": "Active"
@@ -67,7 +67,7 @@
     "description": "EFF's Cindy Cohn and guests dig into surveillance, censorship, platform power, and AI with the people building real alternatives. On hiatus as of early 2026, but its six-season archive is deep and still relevant.",
     "key_topics": ["Surveillance", "Digital rights", "AI & privacy"],
     "website_url": "https://www.eff.org/how-to-fix-the-internet-podcast",
-    "status": "On hiatus — archive still active"
+    "status": "On hiatus; archive still active"
   },
   {
     "title": "CIVICUS Voices",

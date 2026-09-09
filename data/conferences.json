@@ -1,0 +1,102 @@
+[
+  {
+    "title": "RightsCon",
+    "organizer": "Access Now",
+    "primary_category": "Flagship Digital Rights",
+    "target_audience": "Activists, Technical Defenders, Legal Scholars, Policymakers",
+    "description": "The largest annual summit on human rights in the digital age, bringing together activists, technologists, journalists, and policymakers from 150+ countries. Sessions cover surveillance, censorship, platform accountability, AI, and internet shutdowns.",
+    "key_topics": ["Digital rights", "Surveillance & censorship", "Internet policy"],
+    "website_url": "https://www.rightscon.org/",
+    "status": "Between editions. The planned May 2026 Lusaka, Zambia edition was called off days before it began after the Zambian government, under pressure reportedly tied to Taiwanese participants, demanded Access Now exclude at-risk communities; Access Now refused. A future edition is planned but not yet scheduled as of this writing."
+  },
+  {
+    "title": "Global Gathering (formerly Internet Freedom Festival)",
+    "organizer": "Team CommUNITY",
+    "primary_category": "Flagship Digital Rights",
+    "target_audience": "Technical Defenders, Activists",
+    "description": "A community-built, invite-open gathering for the people who build and maintain digital security and circumvention tools for activists and journalists worldwide. Started in Valencia, Spain as the 'Internet Freedom Festival'; paused during the pandemic and re-emerged under the Global Gathering name once large in-person events were viable again.",
+    "key_topics": ["Circumvention tools", "Digital security training", "Practitioner community"],
+    "website_url": "https://www.digitalrights.community/",
+    "status": "Active. 2026 edition September 4-6 in Portugal."
+  },
+  {
+    "title": "CPDP (Computers, Privacy & Data Protection)",
+    "organizer": "CPDP Conferences (academic, civil-society, industry, and regulator consortium)",
+    "primary_category": "Privacy & Data Protection Policy",
+    "target_audience": "Legal Scholars, Policymakers, Technical Defenders",
+    "description": "An annual Brussels conference bringing together regulators, academics, civil society, and industry to debate the legal and technical frontiers of privacy and data protection, including its real-world effect on surveillance and digital rights.",
+    "key_topics": ["Data protection law", "Privacy regulation", "AI governance"],
+    "website_url": "https://www.cpdpconferences.org/",
+    "status": "Active. Annual, held in Brussels."
+  },
+  {
+    "title": "Oslo Freedom Forum",
+    "organizer": "Human Rights Foundation",
+    "primary_category": "Human Rights & Democracy",
+    "target_audience": "Activists, General Public",
+    "description": "A high-profile gathering where dissidents, political prisoners, and human rights defenders tell their own stories directly to an audience of journalists, policymakers, and philanthropists, aimed at building support and visibility for their causes.",
+    "key_topics": ["Dissident testimony", "Authoritarianism", "Democracy advocacy"],
+    "website_url": "https://oslofreedomforum.com/",
+    "status": "Active. 2026 edition June 1-3 in Oslo, Norway."
+  },
+  {
+    "title": "Forum on Internet Freedom in Africa (FIFAfrica)",
+    "organizer": "CIPESA (Collaboration on International ICT Policy for East and Southern Africa)",
+    "primary_category": "Regional Digital Rights",
+    "target_audience": "Activists, Technical Defenders, Policymakers",
+    "description": "Africa's leading digital rights and internet policy gathering, convening activists, regulators, and technologists from across the continent to address internet shutdowns, data protection, disinformation, and access.",
+    "key_topics": ["African digital rights", "Internet shutdowns", "Tech policy"],
+    "website_url": "https://internetfreedom.africa/",
+    "status": "Active. 13th edition, September 28-October 1, 2026 in Mauritius."
+  },
+  {
+    "title": "International Civil Society Week (ICSW)",
+    "organizer": "CIVICUS",
+    "primary_category": "Civil Society Convening",
+    "target_audience": "Activists, General Public",
+    "description": "Billed as the world's largest civil society gathering, ICSW brings together activists, HRDs, and CSOs globally for conferences, workshops, and cultural sessions on democracy, civic space, and social change. Descended from the CIVICUS World Assembly, running in various forms since 1995.",
+    "key_topics": ["Civic space", "Movement building", "Democracy"],
+    "website_url": "https://icsw.civicus.org/",
+    "status": "Periodic, not strictly annual. Most recent edition was November 2025 in Bangkok, Thailand; the next edition's date and location were not yet announced as of this writing."
+  },
+  {
+    "title": "Internet Governance Forum (IGF)",
+    "organizer": "United Nations",
+    "primary_category": "Internet Governance & Policy",
+    "target_audience": "Policymakers, Legal Scholars, Technical Defenders",
+    "description": "The UN's annual multi-stakeholder forum on internet policy, where governments, civil society, and industry debate issues from digital rights and AI governance to access and cybersecurity on equal footing.",
+    "key_topics": ["Internet governance", "Multi-stakeholder policy", "Digital rights"],
+    "website_url": "https://www.intgovforum.org/en",
+    "status": "Active. 21st annual meeting, December 14-18, 2026."
+  },
+  {
+    "title": "Chaos Communication Congress (CCC)",
+    "organizer": "Chaos Computer Club",
+    "primary_category": "Hacker & Digital Rights Community",
+    "target_audience": "Technical Defenders, Activists",
+    "description": "Europe's largest and longest-running hacker congress, held in Germany each winter. Alongside deeply technical security talks, it has a strong civil-liberties and digital-rights track and community, born from CCC's long history of privacy and surveillance activism.",
+    "key_topics": ["Hacker community", "Surveillance & privacy activism", "Security research"],
+    "website_url": "https://events.ccc.de/en/congress/",
+    "status": "Active. 40th Congress (40C3), late December 2026, Hamburg."
+  },
+  {
+    "title": "Nonprofit Technology Conference (NTC)",
+    "organizer": "NTEN",
+    "primary_category": "Nonprofit Technology & Security",
+    "target_audience": "General Public, Technical Defenders",
+    "description": "The largest US gathering focused specifically on technology for the nonprofit sector, with sessions on cybersecurity, digital equity, and responsible tech adoption for organizations that usually can't afford dedicated IT or security staff.",
+    "key_topics": ["Nonprofit cybersecurity", "Digital equity", "Tech capacity-building"],
+    "website_url": "https://www.nten.org/gather/ntc",
+    "status": "Active. 2026 edition, Washington, DC."
+  },
+  {
+    "title": "Global Investigative Journalism Conference (GIJC)",
+    "organizer": "Global Investigative Journalism Network (GIJN)",
+    "primary_category": "Investigative Journalism & Accountability",
+    "target_audience": "Activists, Legal Scholars, General Public",
+    "description": "The world's largest gathering of investigative reporters, with heavy overlap in practice and personnel with the human rights and anti-corruption investigation space covered by outlets like Forbidden Stories and Global Witness.",
+    "key_topics": ["Investigative journalism", "Cross-border reporting", "Accountability"],
+    "website_url": "https://gijn.org/global-conferences/",
+    "status": "Biennial. No 2026 edition; the next full conference is planned for 2027 in the Netherlands. GIJN runs a smaller 'Investigative Journalism Week' in the off years, including one planned for October 2026."
+  }
+]
