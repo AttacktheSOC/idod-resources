@@ -4,89 +4,89 @@
     "publisher_or_creator": "Amnesty International",
     "primary_category": "Field Investigations",
     "target_audience": "General Public",
-    "description": "A narrative series that takes listeners inside Amnesty International's Research and Crisis Response teams as they investigate abuses in some of the world's most dangerous and volatile places. Six episodes (2020) cover cases from a hidden migrant-worker abuse scandal to a mass-surveillance operation ('Unknown Number'). The series appears to have concluded after its first season, but remains one of the best produced windows into how a field investigation actually happens.",
+    "description": "This one takes you inside Amnesty's Research and Crisis Response teams as they investigate abuses in some really dangerous places. The six episodes go from a hidden migrant worker abuse scandal to a mass surveillance operation (\"Unknown Number\").",
     "key_topics": ["Field investigations", "Migrant worker abuse", "Digital surveillance"],
     "website_url": "https://www.amnesty.org/en/witness/",
-    "status": "Archived (2020), six episodes, still worth the listen"
+    "status": "Finished in 2020 after six episodes, but it's still one of the best looks at how a field investigation actually happens."
   },
   {
     "title": "Rights on the Line",
     "publisher_or_creator": "Front Line Defenders",
     "primary_category": "Frontline Activism",
     "target_audience": "Activists",
-    "description": "Human rights defenders speaking in their own words about the personal cost of the work and how they keep going. Episodes have covered activism in Palestine, digital rights in Africa, environmental defenders, and LGBTQI+ rights. Now in its fifth season and still releasing new episodes.",
+    "description": "Human rights defenders talk in their own words about what the work costs them and how they keep going. They've covered Palestine, digital rights in Africa, environmental defenders and LGBTQI+ rights.",
     "key_topics": ["Defenders at risk", "Activist testimony", "Protection & security"],
     "website_url": "https://www.frontlinedefenders.org/en/podcast",
-    "status": "Active"
+    "status": "It's been quiet lately. The latest episode I could find is from November 2025, but there's a big back catalog."
   },
   {
     "title": "Rights & Wrongs",
     "publisher_or_creator": "Human Rights Watch",
     "primary_category": "Field Investigations",
     "target_audience": "General Public",
-    "description": "HRW's flagship podcast, hosted by writer and lawyer Ngofeen Mputubwele, takes one major human rights story per episode and works it through HRW's own researchers and voices from the ground. Actively producing new seasons, including a 2026 season on forced displacement.",
+    "description": "HRW's flagship podcast, hosted by writer and lawyer Ngofeen Mputubwele. Each episode takes one big human rights story and tells it through HRW's own researchers and people who were there.",
     "key_topics": ["Investigative reporting", "Displacement & refugees", "Accountability"],
     "website_url": "https://www.hrw.org/video-photos/podcast/rights-and-wrongs",
-    "status": "Active"
+    "status": "Active, with new episodes in December 2026."
   },
   {
     "title": "Strength + Solidarity",
     "publisher_or_creator": "Hosted by Akwe Amosu",
     "primary_category": "Frontline Activism",
     "target_audience": "Activists",
-    "description": "Conversations with rights activists worldwide about the tactics and strategy behind their work: building movements, weathering state repression, and avoiding burnout. Long-running and focused on the how of activism, not the news cycle around it.",
+    "description": "Conversations with rights activists from around the world about the tactics and strategy behind their work, like building movements, getting through state repression and avoiding burnout. It's more about how activism works than what's in the news.",
     "key_topics": ["Movement building", "State repression", "Activist strategy & burnout"],
-    "website_url": "https://strengthandsolidarity.org/podcasts/",
-    "status": "Long-running"
+    "website_url": "https://strengthandsolidarity.substack.com/",
+    "status": "It's moved to Substack because the organization behind it is winding down. The first 50 episodes are also on the original site (https://strengthandsolidarity.org/podcasts/)."
   },
   {
     "title": "Entitled",
     "publisher_or_creator": "Yale Law School's Schell Center & the University of Chicago's Pozen Family Center for Human Rights",
     "primary_category": "Legal & Policy",
     "target_audience": "Legal Scholars",
-    "description": "Law professors Claudia Flores (Yale) and Tom Ginsburg (UChicago) unpack the legal frameworks behind international human rights: why rights matter, where the framework strains, and how enforcement plays out in the real world.",
+    "description": "Law professors Claudia Flores (Yale) and Tom Ginsburg (UChicago) talk through the law behind international human rights, including why rights matter, where the system struggles, and how enforcement works in the real world.",
     "key_topics": ["International human rights law", "Enforcement mechanisms", "Policy debates"],
     "website_url": "https://law.yale.edu/schell/entitled-podcast",
-    "status": "Active"
+    "status": "Active, with new episodes in December 2026."
   },
   {
     "title": "KickBack: The Global Anticorruption Podcast",
     "publisher_or_creator": "Centre for the Study of Corruption, University of Sussex (formerly the Global Anticorruption Blog / ICRN)",
     "primary_category": "Legal & Policy",
     "target_audience": "Legal Scholars",
-    "description": "Interviews with scholars, investigators, and policymakers on how corruption actually works and how it's fought: state capture, sports integrity, sanctions and enforcement tools like the FCPA, and the journalists and whistleblowers who expose it.",
+    "description": "Interviews with scholars, investigators and policymakers about how corruption really works and how people fight it, from state capture and sports to sanctions, along with the journalists and whistleblowers who expose it.",
     "key_topics": ["Anti-corruption", "Kleptocracy", "International enforcement"],
     "website_url": "https://www.sussex.ac.uk/research/centres/centre-for-study-of-corruption/about/kickback_and_blog",
-    "status": "Active"
+    "status": "Active, with new episodes in 2026."
   },
   {
     "title": "How to Fix the Internet",
     "publisher_or_creator": "Electronic Frontier Foundation",
     "primary_category": "Digital Rights",
     "target_audience": "Technical Defenders",
-    "description": "EFF's Cindy Cohn and guests dig into surveillance, censorship, platform power, and AI with the people building real alternatives. On hiatus as of early 2026, but its six-season archive is deep and still relevant.",
+    "description": "EFF's Cindy Cohn and her guests get into surveillance, censorship, platform power and AI with the people building real alternatives. The same feed now has Privacy's Defenders too, a five-part series from fall 2026 about the fights for digital privacy since the early internet.",
     "key_topics": ["Surveillance", "Digital rights", "AI & privacy"],
     "website_url": "https://www.eff.org/how-to-fix-the-internet-podcast",
-    "status": "On hiatus; archive still active"
+    "status": "How to Fix the Internet has been on hiatus since its sixth season in 2025, but all six seasons are still up and worth your time."
   },
   {
     "title": "CIVICUS Voices",
     "publisher_or_creator": "CIVICUS (global civil society alliance)",
     "primary_category": "Frontline Activism",
     "target_audience": "Activists",
-    "description": "A season-based series centering the voices of people, communities, and organizations defending civil liberties. Recent seasons have focused on the right to peaceful assembly, from labor protests to LGBTQI+ activism in Africa.",
+    "description": "A podcast that runs in seasons and hears from the people, communities and organizations defending civil liberties. The recent ones have been about protest, from housing and workers' rights to how protesters are being watched.",
     "key_topics": ["Civic space", "Freedom of assembly", "Grassroots organizing"],
-    "website_url": "https://www.civicus.org/index.php/media-center/resources/podcastcivicusvoices",
-    "status": "Active"
+    "website_url": "https://www.buzzsprout.com/1762678",
+    "status": "Active, and the sixth season came out in spring 2026."
   },
   {
     "title": "Mongabay Newscast",
     "publisher_or_creator": "Mongabay",
     "primary_category": "Environmental Justice",
     "target_audience": "General Public",
-    "description": "A long-running, prolific environmental journalism podcast that regularly features Indigenous land defenders, community land-rights fights, and the human cost of extraction, alongside broader biodiversity and climate reporting.",
+    "description": "A long-running environmental podcast that often features Indigenous land defenders, community land rights fights and what extraction does to people, along with wider reporting on biodiversity and climate.",
     "key_topics": ["Indigenous land rights", "Environmental defenders", "Extraction & conservation"],
     "website_url": "https://news.mongabay.com/podcasts/",
-    "status": "Active"
+    "status": "Active, with new episodes in December 2026."
   }
 ]
